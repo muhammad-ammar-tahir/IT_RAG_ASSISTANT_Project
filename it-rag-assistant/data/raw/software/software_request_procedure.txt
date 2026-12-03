@@ -1,0 +1,22 @@
+Version: 2.5 | Effective: 2026-03-01
+
+Document ID: SW-002
+Title: Software Request Procedure
+Owner: Software Asset Management
+Publisher: Harborline Systems IT Knowledge Base (synthetic).
+This document is invented for a university assignment. It is not an operational policy of any real company.
+
+PURPOSE
+Employees use this procedure to obtain software. Catalog items and non-catalog items follow different paths. Buying a license on a personal card and expensing it does not make the software approved.
+
+CATALOG REQUESTS
+Items already in the approved catalog are requested in Company Portal and are auto-approved. The install begins on the next device check-in. Most catalog installs finish the same day. If Company Portal shows a failure, the employee files a ticket and includes the application name and the time of the attempt. IT support does not email installers around the portal.
+
+NON-CATALOG REQUESTS
+Software that is not in the catalog uses form SW-REQ. The manager approves first. IT support reviews the request second. Standard fulfillment for an approved non-catalog request is 3 business days. A request whose cost is over 500 US dollars per year also needs finance approval and admin approval before purchase. Trial licenses last a maximum of 30 days. A trial that is still installed on day 31 is removed by the compliance scan.
+
+DENIALS
+A request is denied when the same capability already exists in Microsoft 365 E3 or Zoom Workplace, when the vendor will not sign the company data terms, or when the tool is on the prohibited list. The prohibited list includes AnyDesk, personal TeamViewer, and unlicensed remote-control tools. Denied requests can be appealed once to software asset management within 10 business days.
+
+REVISION
+Version 2.5, effective 2026-03-01, set the non-catalog fulfillment target at 3 business days and the trial cap at 30 days. The previous target was 10 business days. Contact software-asset@harborline.example for form SW-REQ help.

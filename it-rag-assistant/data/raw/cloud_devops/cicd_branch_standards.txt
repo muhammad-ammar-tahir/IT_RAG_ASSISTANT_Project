@@ -1,0 +1,22 @@
+Version: 2.6 | Effective: 2026-04-20
+
+Document ID: CLD-002
+Title: CI/CD Branch and Release Standards
+Owner: Cloud Platform
+Publisher: Harborline Systems IT Knowledge Base (synthetic).
+This document is invented for a university assignment. It is not an operational policy of any real company.
+
+PURPOSE
+This standard describes how Harborline application code moves from a change to production. It applies to repositories in the company source host. A personal repository is not a production path.
+
+BRANCH RULES
+The default branch is main. Merging to main requires 2 approving reviews and a green pipeline. Direct pushes to main are blocked. Force-push on main is blocked. Reviews from the author do not count toward the 2 approvals. At least one approval must come from a person who is not on the same story, when a second reviewer exists on the team.
+
+PIPELINE GATES
+The pipeline runs Semgrep for static analysis. A failed Semgrep check blocks the merge. Dependency alerts must be triaged before release. A critical dependency advisory blocks the production tag. The pipeline identity is a workload role. Developers do not paste cloud keys into pipeline variables. Secrets live in the pipeline secret store.
+
+PRODUCTION RELEASE
+Production deploys only from tags that match vX.Y.Z, for example v2.4.0. A branch deploy to production is not allowed. The production deploy window is weekdays from 10:00 to 16:00 UTC, except during the month-end freeze defined by the production change standard. A rollback uses the previous immutable tag. Hotfixes still require the 2 reviews, unless a Sev-1 incident commander records an emergency override.
+
+REVISION
+Version 2.6, effective 2026-04-20, raised the review count from 1 to 2 and named Semgrep as the required static-analysis check. Contact cloud-platform@harborline.example when a repository cannot enable these controls. The repository stays out of production until it can.

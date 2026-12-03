@@ -1,0 +1,97 @@
+%PDF-1.3
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/Contents 7 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 6 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+4 0 obj
+<<
+/PageMode /UseNone /Pages 6 0 R /Type /Catalog
+>>
+endobj
+5 0 obj
+<<
+/Author (Harborline Systems IT \(synthetic\)) /CreationDate (D:20261203231000+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261203231000+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Privileged Access Approval Standard) /Trapped /False
+>>
+endobj
+6 0 obj
+<<
+/Count 1 /Kids [ 3 0 R ] /Type /Pages
+>>
+endobj
+7 0 obj
+<<
+/Length 2937
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 793.8898 Tm (Version: 4.2 | Effective: 2026-08-12) Tj T* ET
+BT 1 0 0 1 48 774.3898 Tm (Document ID: SEC-005) Tj T* ET
+BT 1 0 0 1 48 761.3898 Tm (Title: Privileged Access Approval Standard) Tj T* ET
+BT 1 0 0 1 48 748.3898 Tm (Owner: Security Operations) Tj T* ET
+BT 1 0 0 1 48 735.3898 Tm (Publisher: Harborline Systems IT Knowledge Base \(synthetic\).) Tj T* ET
+BT 1 0 0 1 48 722.3898 Tm (This document is invented for a university assignment. It is not an operational policy of any real company.) Tj T* ET
+BT 1 0 0 1 48 702.8898 Tm (PURPOSE) Tj T* ET
+BT 1 0 0 1 48 689.8898 Tm (This standard is admin-only. It governs membership in highly privileged groups, including Domain Admins, the) Tj T* ET
+BT 1 0 0 1 48 676.8898 Tm (cloud root-equivalent roles, and the firewall admin role. Standing privilege is treated as an incident waiting to) Tj T* ET
+BT 1 0 0 1 48 663.8898 Tm (happen. Access is granted just in time, recorded, and removed automatically.) Tj T* ET
+BT 1 0 0 1 48 644.3898 Tm (JUST IN TIME) Tj T* ET
+BT 1 0 0 1 48 631.3898 Tm (Standing membership in Domain Admins is prohibited. Elevation uses privileged identity management. The) Tj T* ET
+BT 1 0 0 1 48 618.3898 Tm (maximum elevation is 8 hours. A request longer than 8 hours is split or denied. Domain admin elevation also) Tj T* ET
+BT 1 0 0 1 48 605.3898 Tm (requires change-advisory-board approval before the window starts, except during a declared Sev-1 where the) Tj T* ET
+BT 1 0 0 1 48 592.3898 Tm (incident commander may approve verbally and record it within 4 hours. The same person cannot be both the) Tj T* ET
+BT 1 0 0 1 48 579.3898 Tm (requester and the only approver.) Tj T* ET
+BT 1 0 0 1 48 559.8898 Tm (BREAK GLASS) Tj T* ET
+BT 1 0 0 1 48 546.8898 Tm (Two break-glass accounts exist: BG-01 and BG-02. Their passwords are sealed in the physical safe in HQ room) Tj T* ET
+BT 1 0 0 1 48 533.8898 Tm (4B. Retrieval requires two-person integrity. Both people sign the safe log. The password is rotated after every) Tj T* ET
+BT 1 0 0 1 48 520.8898 Tm (use and also every 30 days if unused. A break-glass login pages the security admin immediately. Using a) Tj T* ET
+BT 1 0 0 1 48 507.8898 Tm (break-glass account for routine work is a policy violation and is reviewed the next business day.) Tj T* ET
+BT 1 0 0 1 48 488.3898 Tm (REVIEWS) Tj T* ET
+BT 1 0 0 1 48 475.3898 Tm (Admins recertify the privileged role catalog on the first Monday of each quarter. Roles with no owner are) Tj T* ET
+BT 1 0 0 1 48 462.3898 Tm (disabled. Session recordings for firewall admin and domain admin elevations are retained for 1 year. Version 4.2,) Tj T* ET
+BT 1 0 0 1 48 449.3898 Tm (effective 2026-08-12, removed the 24-hour elevation option that version 4.1 still allowed for project work. The) Tj T* ET
+BT 1 0 0 1 48 436.3898 Tm (cap is now 8 hours for every group covered by this standard.) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000061 00000 n 
+0000000092 00000 n 
+0000000199 00000 n 
+0000000402 00000 n 
+0000000470 00000 n 
+0000000784 00000 n 
+0000000843 00000 n 
+trailer
+<<
+/ID 
+[<d89529195dead8ad8e4212fdded3b8a8><d89529195dead8ad8e4212fdded3b8a8>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 5 0 R
+/Root 4 0 R
+/Size 8
+>>
+startxref
+3831
+%%EOF

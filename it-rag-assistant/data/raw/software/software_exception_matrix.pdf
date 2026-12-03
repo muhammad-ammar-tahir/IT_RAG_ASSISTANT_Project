@@ -1,0 +1,94 @@
+%PDF-1.3
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/Contents 7 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 6 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+4 0 obj
+<<
+/PageMode /UseNone /Pages 6 0 R /Type /Catalog
+>>
+endobj
+5 0 obj
+<<
+/Author (Harborline Systems IT \(synthetic\)) /CreationDate (D:20261203231000+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261203231000+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Software Exception Approval Matrix) /Trapped /False
+>>
+endobj
+6 0 obj
+<<
+/Count 1 /Kids [ 3 0 R ] /Type /Pages
+>>
+endobj
+7 0 obj
+<<
+/Length 2474
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 793.8898 Tm (Version: 1.3 | Effective: 2026-09-15) Tj T* ET
+BT 1 0 0 1 48 774.3898 Tm (Document ID: SW-005) Tj T* ET
+BT 1 0 0 1 48 761.3898 Tm (Title: Software Exception Approval Matrix) Tj T* ET
+BT 1 0 0 1 48 748.3898 Tm (Owner: Software Asset Management) Tj T* ET
+BT 1 0 0 1 48 735.3898 Tm (Publisher: Harborline Systems IT Knowledge Base \(synthetic\).) Tj T* ET
+BT 1 0 0 1 48 722.3898 Tm (This document is invented for a university assignment. It is not an operational policy of any real company.) Tj T* ET
+BT 1 0 0 1 48 702.8898 Tm (PURPOSE) Tj T* ET
+BT 1 0 0 1 48 689.8898 Tm (This matrix is admin-only. It authorizes a temporary departure from the approved software catalog. An exception) Tj T* ET
+BT 1 0 0 1 48 676.8898 Tm (is not a silent standard. It has an owner, a compensating control, and a hard end date.) Tj T* ET
+BT 1 0 0 1 48 657.3898 Tm (LIMITS) Tj T* ET
+BT 1 0 0 1 48 644.3898 Tm (An exception lasts at most 90 days. The ticket needs admin sign-off, a compensating control ID, and an expiry) Tj T* ET
+BT 1 0 0 1 48 631.3898 Tm (date before the software is allowed through AppLocker. Exceptions are recorded in register EXC-SW. Silent) Tj T* ET
+BT 1 0 0 1 48 618.3898 Tm (renewal is prohibited. An expired exception is removed within 2 business days. IT support runs that removal. The) Tj T* ET
+BT 1 0 0 1 48 605.3898 Tm (admin confirms the register row is closed.) Tj T* ET
+BT 1 0 0 1 48 585.8898 Tm (COMPENSATING CONTROLS) Tj T* ET
+BT 1 0 0 1 48 572.8898 Tm (Every exception names a control such as a dedicated VLAN, a disabled outbound path, or extra logging. A) Tj T* ET
+BT 1 0 0 1 48 559.8898 Tm (business reason without a control ID is incomplete and must not be approved. Exceptions for AnyDesk, personal) Tj T* ET
+BT 1 0 0 1 48 546.8898 Tm (TeamViewer, or another unattended remote-access tool are not available under this matrix. Those tools stay) Tj T* ET
+BT 1 0 0 1 48 533.8898 Tm (prohibited.) Tj T* ET
+BT 1 0 0 1 48 514.3898 Tm (REVIEW) Tj T* ET
+BT 1 0 0 1 48 501.3898 Tm (The admin reviews EXC-SW every Monday. Rows inside 14 days of expiry are either replaced with a catalog) Tj T* ET
+BT 1 0 0 1 48 488.3898 Tm (product or scheduled for removal. Version 1.3, effective 2026-09-15, cut the maximum duration from 180 days to) Tj T* ET
+BT 1 0 0 1 48 475.3898 Tm (90 days. Older exceptions that still show 180 days are corrected at the next Monday review.) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000061 00000 n 
+0000000092 00000 n 
+0000000199 00000 n 
+0000000402 00000 n 
+0000000470 00000 n 
+0000000783 00000 n 
+0000000842 00000 n 
+trailer
+<<
+/ID 
+[<d59d8353be885b66663d3043021ccb0f><d59d8353be885b66663d3043021ccb0f>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 5 0 R
+/Root 4 0 R
+/Size 8
+>>
+startxref
+3367
+%%EOF

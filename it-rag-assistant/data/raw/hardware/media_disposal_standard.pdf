@@ -1,0 +1,95 @@
+%PDF-1.3
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/Contents 7 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 6 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+4 0 obj
+<<
+/PageMode /UseNone /Pages 6 0 R /Type /Catalog
+>>
+endobj
+5 0 obj
+<<
+/Author (Harborline Systems IT \(synthetic\)) /CreationDate (D:20261203231000+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261203231000+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Media Disposal and Destruction Standard) /Trapped /False
+>>
+endobj
+6 0 obj
+<<
+/Count 1 /Kids [ 3 0 R ] /Type /Pages
+>>
+endobj
+7 0 obj
+<<
+/Length 2671
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 793.8898 Tm (Version: 3.1 | Effective: 2026-06-30) Tj T* ET
+BT 1 0 0 1 48 774.3898 Tm (Document ID: HW-005) Tj T* ET
+BT 1 0 0 1 48 761.3898 Tm (Title: Media Disposal and Destruction Standard) Tj T* ET
+BT 1 0 0 1 48 748.3898 Tm (Owner: Workplace Technology) Tj T* ET
+BT 1 0 0 1 48 735.3898 Tm (Publisher: Harborline Systems IT Knowledge Base \(synthetic\).) Tj T* ET
+BT 1 0 0 1 48 722.3898 Tm (This document is invented for a university assignment. It is not an operational policy of any real company.) Tj T* ET
+BT 1 0 0 1 48 702.8898 Tm (PURPOSE) Tj T* ET
+BT 1 0 0 1 48 689.8898 Tm (This standard is admin-only. It covers disks and other media that leave Harborline custody, whether for reuse,) Tj T* ET
+BT 1 0 0 1 48 676.8898 Tm (return-to-vendor, or destruction. IT support may collect the media. Only an admin in the Hardware Admin role) Tj T* ET
+BT 1 0 0 1 48 663.8898 Tm (may sign the disposal ticket.) Tj T* ET
+BT 1 0 0 1 48 644.3898 Tm (WIPING) Tj T* ET
+BT 1 0 0 1 48 631.3898 Tm (Drives that will be reused are wiped to NIST SP 800-88 Clear before they are returned to the spare pool. A drive) Tj T* ET
+BT 1 0 0 1 48 618.3898 Tm (that fails the wipe, or that held data from a Sev-1 incident, is not reused. It is sent for physical destruction. Clear) Tj T* ET
+BT 1 0 0 1 48 605.3898 Tm (is the method named in this standard. A quick format does not meet NIST SP 800-88 Clear and is rejected.) Tj T* ET
+BT 1 0 0 1 48 585.8898 Tm (DESTRUCTION AND RECORDS) Tj T* ET
+BT 1 0 0 1 48 572.8898 Tm (The destruction vendor is GreenShred Synthetic Ltd. Pickup is scheduled on the second Friday of each month.) Tj T* ET
+BT 1 0 0 1 48 559.8898 Tm (Certificates of destruction are retained for 7 years in the GRC vault. The certificate must list the asset tag or the) Tj T* ET
+BT 1 0 0 1 48 546.8898 Tm (drive serial. A pickup without a certificate is treated as an open disposal until the vendor supplies the document.) Tj T* ET
+BT 1 0 0 1 48 533.8898 Tm (The Hardware Admin chases the certificate within 10 business days.) Tj T* ET
+BT 1 0 0 1 48 514.3898 Tm (ROLES) Tj T* ET
+BT 1 0 0 1 48 501.3898 Tm (IT support may pull a disk and store it in the locked cage. IT support may not sign the disposal ticket and may) Tj T* ET
+BT 1 0 0 1 48 488.3898 Tm (not hand media to the vendor. The Hardware Admin signs, watches the chain of custody, and uploads the) Tj T* ET
+BT 1 0 0 1 48 475.3898 Tm (certificate. Two people attend the pickup. Version 3.1, effective 2026-06-30, added the rule that Sev-1 media is) Tj T* ET
+BT 1 0 0 1 48 462.3898 Tm (always destroyed rather than wiped and reused.) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000061 00000 n 
+0000000092 00000 n 
+0000000199 00000 n 
+0000000402 00000 n 
+0000000470 00000 n 
+0000000788 00000 n 
+0000000847 00000 n 
+trailer
+<<
+/ID 
+[<84e72d6047082481801a921b93d0a0b9><84e72d6047082481801a921b93d0a0b9>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 5 0 R
+/Root 4 0 R
+/Size 8
+>>
+startxref
+3569
+%%EOF

@@ -1,0 +1,26 @@
+doc_id,category,title,filename,source,version,effective_date,allowed_roles,owner
+NET-001,network,Remote Access VPN Policy,vpn_remote_access_policy.md,synthetic://harborline-itkb/network/NET-001,3.2,2026-04-01,employee|it_support|admin,Network Engineering
+NET-002,network,Wireless SSID Standards,wifi_ssid_standards.txt,synthetic://harborline-itkb/network/NET-002,2.4,2026-02-15,employee|it_support|admin,Network Engineering
+NET-003,network,DNS Change Windows and Records,dns_change_windows.csv,synthetic://harborline-itkb/network/NET-003,1.6,2026-01-20,it_support|admin,Network Engineering
+NET-004,network,Firewall Rule Request Runbook,firewall_rule_request.docx,synthetic://harborline-itkb/network/NET-004,2.1,2026-03-10,it_support|admin,Network Engineering
+NET-005,network,Network Change Approval Matrix,network_change_approval_matrix.pdf,synthetic://harborline-itkb/network/NET-005,4.0,2026-05-01,admin,Network Engineering
+SEC-001,security,Workforce MFA Enrollment Policy,mfa_enrollment_policy.md,synthetic://harborline-itkb/security/SEC-001,5.1,2026-06-01,employee|it_support|admin,Security Operations
+SEC-002,security,Phishing Report and Containment Procedure,phishing_response_procedure.txt,synthetic://harborline-itkb/security/SEC-002,3.0,2026-03-18,it_support|admin,Security Operations
+SEC-003,security,Password and Lockout Standard,password_standard.csv,synthetic://harborline-itkb/security/SEC-003,2.8,2026-01-05,employee|it_support|admin,Security Operations
+SEC-004,security,Security Incident Severity Runbook,incident_severity_runbook.docx,synthetic://harborline-itkb/security/SEC-004,3.3,2026-07-01,it_support|admin,Security Operations
+SEC-005,security,Privileged Access Approval Standard,privileged_access_approval.pdf,synthetic://harborline-itkb/security/SEC-005,4.2,2026-08-12,admin,Security Operations
+HW-001,hardware,Laptop Refresh Policy,laptop_refresh_policy.md,synthetic://harborline-itkb/hardware/HW-001,2.0,2026-02-01,employee|it_support|admin,Workplace Technology
+HW-002,hardware,Peripheral and Docking Standards,peripheral_standards.txt,synthetic://harborline-itkb/hardware/HW-002,1.9,2025-11-01,employee|it_support|admin,Workplace Technology
+HW-003,hardware,Asset Tag and Inventory Rules,asset_tag_register.csv,synthetic://harborline-itkb/hardware/HW-003,1.4,2026-04-15,it_support|admin,Workplace Technology
+HW-004,hardware,Follow-Me Printing Runbook,follow_me_printing.docx,synthetic://harborline-itkb/hardware/HW-004,2.2,2026-05-20,it_support|admin,Workplace Technology
+HW-005,hardware,Media Disposal and Destruction Standard,media_disposal_standard.pdf,synthetic://harborline-itkb/hardware/HW-005,3.1,2026-06-30,admin,Workplace Technology
+SW-001,software,Approved Software Catalog,approved_software_catalog.md,synthetic://harborline-itkb/software/SW-001,6.0,2026-09-01,employee|it_support|admin,Software Asset Management
+SW-002,software,Software Request Procedure,software_request_procedure.txt,synthetic://harborline-itkb/software/SW-002,2.5,2026-03-01,employee|it_support|admin,Software Asset Management
+SW-003,software,License Pool Inventory,license_pool_inventory.csv,synthetic://harborline-itkb/software/SW-003,1.7,2026-10-01,it_support|admin,Software Asset Management
+SW-004,software,Patch Tuesday Workstation and Server Runbook,patch_tuesday_runbook.docx,synthetic://harborline-itkb/software/SW-004,4.4,2026-08-01,it_support|admin,Software Asset Management
+SW-005,software,Software Exception Approval Matrix,software_exception_matrix.pdf,synthetic://harborline-itkb/software/SW-005,1.3,2026-09-15,admin,Software Asset Management
+CLD-001,cloud_devops,AWS Access Policy,aws_access_policy.md,synthetic://harborline-itkb/cloud_devops/CLD-001,3.5,2026-07-15,employee|it_support|admin,Cloud Platform
+CLD-002,cloud_devops,CI/CD Branch and Release Standards,cicd_branch_standards.txt,synthetic://harborline-itkb/cloud_devops/CLD-002,2.6,2026-04-20,employee|it_support|admin,Cloud Platform
+CLD-003,cloud_devops,Production On-Call Rotation,oncall_rotation.csv,synthetic://harborline-itkb/cloud_devops/CLD-003,1.8,2026-11-01,it_support|admin,Cloud Platform
+CLD-004,cloud_devops,Backup and Restore Runbook,backup_and_restore.docx,synthetic://harborline-itkb/cloud_devops/CLD-004,3.0,2026-05-12,it_support|admin,Cloud Platform
+CLD-005,cloud_devops,Production Change Approval Standard,production_change_approval.pdf,synthetic://harborline-itkb/cloud_devops/CLD-005,5.0,2026-10-15,admin,Cloud Platform

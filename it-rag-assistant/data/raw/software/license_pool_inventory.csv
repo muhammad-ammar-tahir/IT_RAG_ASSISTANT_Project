@@ -1,0 +1,8 @@
+Version: 1.7 | Effective: 2026-10-01
+pool_id,product,seats,annual_internal_charge_usd,reclaim_after_days,detail
+LIC-ACROBAT,Adobe Acrobat Pro,40,180,45,The Adobe Acrobat Pro pool has 40 seats. The internal charge is 180 US dollars per seat per year. Unused seats are reclaimed after 45 days.
+LIC-VISIO,Microsoft Visio Plan 2,25,120,45,"The Microsoft Visio Plan 2 pool has 25 seats. The internal charge is 120 US dollars per seat per year. Waitlist order is first in, first out."
+LIC-JB,JetBrains All Products,30,250,45,The JetBrains All Products pool has 30 seats. The internal charge is 250 US dollars per seat per year. A seat with no launch for 45 days returns to the pool.
+LIC-RULE,Waitlist policy,n/a,0,45,"When a pool is full, IT support adds the requester to a first-in-first-out waitlist. Positions are not traded. Managers cannot reserve a future seat."
+LIC-OWNER,Pool owner,n/a,0,45,Software Asset Management owns every pool in this inventory. IT support assigns and reclaims seats. Admins approve a pool-size increase.
+LIC-DATE,Inventory effective point,n/a,0,45,Seat counts in version 1.7 are the counts effective 2026-10-01. Do not quote an older spreadsheet. This CSV is the source of truth for the three pools above.

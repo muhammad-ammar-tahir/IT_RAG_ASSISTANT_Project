@@ -1,0 +1,22 @@
+Version: 2.4 | Effective: 2026-02-15
+
+Document ID: NET-002
+Title: Wireless SSID Standards
+Owner: Network Engineering
+Publisher: Harborline Systems IT Knowledge Base (synthetic).
+This document is invented for a university assignment. It is not an operational policy of any real company.
+
+PURPOSE
+Harborline operates three wireless networks. Employees must join the correct SSID so that laptops, guests, and building devices stay on separate virtual LANs. This standard is public so that staff can recognize a rogue access point. An SSID that is not listed here is not a Harborline network.
+
+CORPORATE NETWORK
+The corporate SSID is HELPDESK-CORP. It uses WPA3-Enterprise with 802.1X and EAP-TLS certificates issued by the Harborline device authority. Clients land on VLAN 20. Pre-shared keys are not used on this SSID. A device that fails certificate check is placed in the remediation VLAN and can reach only the enrollment portal. Minimum signal for support is -67 dBm in the seating area. IT support replaces an access point when the daily retry rate exceeds 8 percent.
+
+GUEST AND IOT NETWORKS
+The guest SSID is HELPDESK-GUEST. It uses a captive portal, places clients on VLAN 40, and allows no routes to the intranet. A guest session lasts 8 hours and is then dropped. Guest bandwidth is capped at 10 Mbps down and 2 Mbps up. The building-device SSID is HELPDESK-IOT on VLAN 50. Its pre-shared key is rotated every 90 days by IT support. The key is stored in the network vault entry WIFI-IOT-PSK and is not printed on badges or whiteboards.
+
+ROGUE WIRELESS
+Employees must not plug a personal access point or travel router into a Harborline jack. The switch port is shut automatically when it sees a second DHCP server. Report an unexpected SSID that uses the HELPDESK name to network-engineering@harborline.example within one hour. IT support hunts the device with the floor survey kit and files ticket type NET-ROGUE. Visitors receive guest credentials from reception, not from a teammate's phone.
+
+CHANGE CONTROL
+Renaming an SSID or changing its VLAN requires an admin approval because laptops cache profiles. Version 2.4 retired the legacy SSID HELPDESK-PSK on 2026-02-15. Clients that still show that name should forget the network and join HELPDESK-CORP.

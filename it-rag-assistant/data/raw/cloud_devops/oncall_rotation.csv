@@ -1,0 +1,9 @@
+Version: 1.8 | Effective: 2026-11-01
+rota_id,item,value,detail
+OC-01,shift_length,7 days,The primary on-call shift lasts 7 days and starts on Monday at 09:00 UTC. The secondary shift follows the same clock.
+OC-02,acknowledge_sla,15 minutes,"The primary must acknowledge a page within 15 minutes. If there is no acknowledgement, the page escalates to the admin on call."
+OC-03,paging_service,IT-HELPDESK-PROD,Pages are sent by the PagerDuty service named IT-HELPDESK-PROD. Personal phone numbers are not a substitute for the service.
+OC-04,handover,Sunday 16:00 UTC,"The outgoing primary writes the handover note by Sunday 16:00 UTC. The note lists open incidents, fragile services, and expected changes."
+OC-05,compensation,1 day off after a Sev-1 week,"A primary who worked a week that included a Sev-1 page receives 1 compensatory day off, scheduled with the manager within 20 business days."
+OC-06,coverage_gap,admin fills the gap,"If the primary is unavailable for more than 2 hours, the secondary becomes primary and an admin is told. Leaving the rotation empty is not allowed."
+OC-07,effective,2026-11-01,These rotation rules are version 1.8 effective 2026-11-01. The acknowledgement SLA in version 1.7 was 30 minutes. It is now 15 minutes.

@@ -1,0 +1,10 @@
+Version: 1.4 | Effective: 2026-04-15
+rule_id,topic,value,detail
+AST-R1,tag_format,AST-######,Physical asset tags use the prefix AST- followed by exactly 6 digits. Example shape: AST-104428. Handwritten numbers are not valid tags.
+AST-R2,system_of_record,ServiceNow alm_hardware,"Register the asset in ServiceNow table alm_hardware within 1 business day of receipt. The tag, serial, model, and assigned user are required fields."
+AST-R3,theft_replacement,police report number required,"A theft replacement is not shipped until the ticket contains a police report number. The report number is stored on the asset record, not only in email."
+AST-R4,annual_audit,October,The physical asset audit runs every October. Custodians confirm or dispute each assigned asset during that month.
+AST-R5,missing_asset,10 business days,An asset that cannot be located is marked lost after 10 business days. The manager and workplace technology both sign the lost-asset note.
+AST-R6,spare_pool,HQ cage,Unassigned laptops stay in the HQ cage. Removing a spare without an assignment update in alm_hardware is an audit finding.
+AST-R7,label_damage,reprint within 2 business days,A damaged or missing label is reprinted within 2 business days. Do not invent a new number. Reuse the existing AST tag.
+AST-R8,transfer,same-day record update,"When a laptop moves between employees, IT support updates alm_hardware the same day. The previous user remains the custodian until that update is saved."

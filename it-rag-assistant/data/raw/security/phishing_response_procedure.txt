@@ -1,0 +1,22 @@
+Version: 3.0 | Effective: 2026-03-18
+
+Document ID: SEC-002
+Title: Phishing Report and Containment Procedure
+Owner: Security Operations
+Publisher: Harborline Systems IT Knowledge Base (synthetic).
+This document is invented for a university assignment. It is not an operational policy of any real company.
+
+PURPOSE
+IT support follows this procedure when an employee reports a suspicious message or when a mail gateway alert fires. The goal is to preserve the sample, protect the mailbox, and avoid spreading the lure by forwarding it.
+
+REPORTING
+A suspected phish must be reported to security@harborline.example within 15 minutes of discovery. The reporter uses the Report Phish button in Outlook. Do not forward the message to a colleague or to the security alias, because forwarding can replay links and attachments. The button sends the original headers to the security mailbox and files ticket type SEC-PHISH. If the button is missing, the employee unplugs the laptop from the network and calls the service desk. The analyst then collects the message from the server side.
+
+CREDENTIAL ENTRY
+If the user entered a password or approved a push on a page reached from the message, IT support isolates the mailbox within 30 minutes and resets the password. Isolation means the mailbox cannot send mail and existing sessions are revoked. The password reset follows the MFA policy, including a new factor if the push was approved on the lure. The same 30-minute clock starts when a teammate reports the entry, even if the user is offline. Active sessions are revoked from the identity console before the password is changed.
+
+CAMPAIGNS AND METRICS
+Security runs simulated phishing once per quarter. The click-rate target is under 4 percent of recipients. A quarter that finishes at or above 4 percent triggers an extra training assignment for the clicked population within 10 business days. Repeat clickers, defined as two simulations in a rolling year, attend a live clinic. Results are stored without naming people in the all-hands report.
+
+EVIDENCE
+Keep the original message, header export, and gateway verdict for 1 year. Do not delete the sample after the user is reassured. Version 3.0, effective 2026-03-18, added the 30-minute mailbox isolation clock. Version 2.9 required isolation only by the end of the business day. Escalation path: IT support, then security on-call, then the admin incident commander if mail transport must be stopped.

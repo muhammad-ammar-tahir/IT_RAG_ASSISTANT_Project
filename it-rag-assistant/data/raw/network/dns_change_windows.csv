@@ -1,0 +1,12 @@
+Version: 1.6 | Effective: 2026-01-20
+record_id,item,value,detail
+DNS-01,primary_resolver,dns1.harborline.example,Primary authoritative resolver address is 10.20.1.10. IT support uses this host for internal zone edits during an approved window.
+DNS-02,secondary_resolver,dns2.harborline.example,Secondary authoritative resolver address is 10.20.1.11. It must match the primary before the change window is closed.
+DNS-03,internal_zone,harborline.example,The only internal forward zone managed by this runbook is harborline.example. Reverse zones for 10.20.0.0/16 are edited with the same approval.
+DNS-04,standard_window,Tuesday and Thursday 02:00-04:00 UTC,Standard DNS changes run only on Tuesday and Thursday between 02:00 and 04:00 UTC. Other times require an emergency ticket.
+DNS-05,production_ttl,300,Production A and CNAME records use a TTL of 300 seconds. Do not raise production TTL above 300 unless an admin accepts the slower rollback.
+DNS-06,emergency_ticket,NET-EMERGENCY,Emergency DNS edits use ticket type NET-EMERGENCY and need admin approval before the record is saved. IT support cannot self-approve an emergency edit.
+DNS-07,external_dns,not in this runbook,Public registrar changes for harborline.example are out of scope. They are handled by the admin-only registrar vault and are never made on dns1.
+DNS-08,validation,dig against both resolvers,"After an edit, query both 10.20.1.10 and 10.20.1.11. The change window stays open until the answers and TTLs match."
+DNS-09,rollback,15 minutes,"Keep the previous zone file for 15 minutes after publication. If clients still resolve the old address after one TTL, restore the previous file and page the on-call admin."
+DNS-10,logging,400 days,"DNS change logs and zone diffs are retained for 400 days. The operator, ticket number, and serial of the zone must appear in the change note."

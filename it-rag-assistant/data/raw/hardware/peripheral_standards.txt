@@ -1,0 +1,22 @@
+Version: 1.9 | Effective: 2025-11-01
+
+Document ID: HW-002
+Title: Peripheral and Docking Standards
+Owner: Workplace Technology
+Publisher: Harborline Systems IT Knowledge Base (synthetic).
+This document is invented for a university assignment. It is not an operational policy of any real company.
+
+PURPOSE
+Employees may request the peripherals on this list through the service desk. Devices that are not listed are not connected to a Harborline laptop. The standard exists so that docks, monitors, and headsets work with the managed image and so that removable storage cannot bypass data controls.
+
+APPROVED DEVICES
+Approved monitors are the Dell U2723QE, a 27-inch display, and the LG 27UP850. The approved docking station is the Dell WD22TB4. The approved headset is the Jabra Evolve2 65. One dock and one headset are issued per employee every 24 months. A second monitor is available for roles that the manager marks as design or finance analysis. Keyboards and mice from the same catalog are replaced when they fail and are not on the 24-month clock.
+
+REMOVABLE STORAGE
+Personal USB mass storage is blocked by device-control policy USB-BLOCK-01. That policy blocks USB storage, SD cards, and portable hard disks. Keyboards, mice, and the approved headset are allowed. IT support does not hand out a local administrator exception to copy files onto a thumb drive. File transfer uses the company sync client or an approved ticket attachment.
+
+SETUP
+Connect the Dell WD22TB4 to power before connecting it to the laptop. Use the supplied USB-C cable, not a charge-only phone cable. If the Dell U2723QE or LG 27UP850 stays dark, reseat the cable and then start ticket type HW-DOCK. Include the laptop asset tag and the dock service tag. Firmware for the dock is pushed by the endpoint team on the same ring as workstation patches.
+
+REVISION
+Version 1.9, effective 2025-11-01, replaced the previous WD19 dock with the Dell WD22TB4. Existing WD19 units are retired at the next laptop refresh and are not reissued. Contact workplace-tech@harborline.example for a failed peripheral.
